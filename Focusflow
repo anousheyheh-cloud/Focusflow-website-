@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FocusFlow</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', sans-serif;
+    background: #ffffff;
+    color: #111;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+nav h1 {
+    font-size: 22px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #666;
+}
+
+.button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 260px;
+    border-radius: 15px;
+    padding: 20px;
+    background: #f8f8f8;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+/* COLOUR CODING */
+.blue { border-top: 5px solid #4A90E2; }
+.green { border-top: 5px solid #27AE60; }
+.red { border-top: 5px solid #EB5757; }
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #111;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>FocusFlow</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Bundles</a>
+        <a href="#">About</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Fuel Your Focus</h2>
+    <p>Snack smarter. Study better. Stay focused.</p>
+    <button class="button">Shop Now</button>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+    <h2>What is FocusFlow?</h2>
+    <p>
+        FocusFlow is a premium study snack brand designed for students.
+        Unlike traditional snack brands, our products are built to support
+        focus, energy, and productivity during study sessions, exams, and SACs.
+    </p>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section">
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="card blue">
+            <h3>Study Snack Pack</h3>
+            <p>Perfect for everyday study sessions</p>
+            <p>$5.00</p>
+        </div>
+
+        <div class="card green">
+            <h3>Exam Pack</h3>
+            <p>Designed for sustained energy during exams</p>
+            <p>$5.00</p>
+        </div>
+
+        <div class="card red">
+            <h3>SAC Pack</h3>
+            <p>Stay sharp and focused during assessments</p>
+            <p>$5.00</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- BUNDLES -->
+<section class="section">
+    <h2>Bundles</h2>
+    <p>Save more and stay prepared</p>
+
+    <div class="products">
+
+        <div class="card">
+            <h3>Starter Kit</h3>
+            <p>Perfect for first-time buyers</p>
+            <p>$14.99</p>
+        </div>
+
+        <div class="card">
+            <h3>Exam Week Kit</h3>
+            <p>Everything you need for exam success</p>
+            <p>$25.99</p>
+        </div>
+
+        <div class="card">
+            <h3>5-Pack Bundle</h3>
+            <p>Mix and match your favourites</p>
+            <p>$18.79</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY US -->
+<section class="section">
+    <h2>Why FocusFlow?</h2>
+    <p>
+        ✔ Designed specifically for students <br>
+        ✔ Supports focus and sustained energy <br>
+        ✔ Affordable pricing for everyday use <br>
+        ✔ Available at Coles, Woolworths & online
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 FocusFlow</p>
+    <p>Built for students, by students</p>
+</footer>
+
+</body>
+</html>
